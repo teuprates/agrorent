@@ -1,0 +1,14 @@
+{
+  "name": "AgroRent · Aluguel de máquinas agrícolas",
+  "short_name": "AgroRent",
+  "description": "Encontre e reserve máquinas agrícolas perto de você, mesmo sem sinal.",
+  "start_url": "./#inicio",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F7F4EC",
+  "theme_color": "#1F4D2E",
+  "lang": "pt-BR",
+  "icons": [
+    { "src": "assets/images/brand/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "agrorent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AgroRent: marketplace offline-first de aluguel de máquinas agrícolas (projeto de IHC)",
+  "type": "module",
+  "scripts": {
+    "dev": "node dev-server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

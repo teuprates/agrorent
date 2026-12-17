@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="AgroRent">
+  <rect width="48" height="48" rx="11" fill="#1F4D2E"/>
+  <circle cx="20" cy="28" r="11" fill="none" stroke="#F7F4EC" stroke-width="4" stroke-dasharray="4.2 2.7"/>
+  <circle cx="20" cy="28" r="4" fill="#F7F4EC"/>
+  <path d="M22 25c2-9 9-14 18-14-1 9-6 16-15 17" fill="#7DBE4B"/>
+  <path d="M23 26c4-4 8-8 13-11" stroke="#1F4D2E" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+</svg>
